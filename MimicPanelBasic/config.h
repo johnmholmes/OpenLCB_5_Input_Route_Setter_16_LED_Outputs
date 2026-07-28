@@ -8,7 +8,7 @@
 /* Set to 1 to Force Reset to Factory Defaults, else 0.
  This needs to be done at least once for each new board.
 */
-#define RESET_TO_FACTORY_DEFAULTS 0
+#define RESET_TO_FACTORY_DEFAULTS 1
 
 // ================================================================
 
