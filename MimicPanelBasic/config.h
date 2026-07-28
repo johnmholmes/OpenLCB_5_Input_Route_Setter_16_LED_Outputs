@@ -8,7 +8,7 @@
 /* Set to 1 to Force Reset to Factory Defaults, else 0.
  This needs to be done at least once for each new board.
 */
-#define RESET_TO_FACTORY_DEFAULTS 0
+#define RESET_TO_FACTORY_DEFAULTS 1
 
 // ================================================================
 
@@ -52,7 +52,7 @@ uint8_t pin[NUM_INPUTS] = { 4,16,17,5,18};            // for ESP32
 #define MANU "J Holmes"         // The manufacturer of node
 #define MODEL "ESP32"           // The model of the board
 #define HWVERSION "ESP32 Dev1"  // Hardware version
-#define SWVERSION "1.0.0"         // Software version
+#define SWVERSION "1.0.1"         // Software version
 
 /*
   ************** End of USER DEFINTIONS *****************************
