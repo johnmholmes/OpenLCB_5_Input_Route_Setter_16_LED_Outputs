@@ -161,7 +161,7 @@ extern "C" {
     INDICATORS_12_EID
   };
 
-  extern const char SNII_const_data[] PROGMEM = "\001" MANU "\000" MODEL "\000" HWVERSION "\000" SWVERSION " " OlcbCommonVersion;
+  extern const char SNII_const_data[] PROGMEM = "\001" MANU "\000" MODEL "\000" HWVERSION "\000" SWVERSION ;
 };
 
 // Protocol Identification
