@@ -18,9 +18,9 @@
 #define NUM_INPUTS 5   // CALC BY HAND number of input buttons + Number routes required, requires to match the "pin definition"
 #define NUM_TURNOUTS 8  // number of turnouts in a route changing this requires to the CDI & Memstruct 
 #define NUM_OUTPUTS 12
-const uint8_t outputPins[NUM_OUTPUTS] = {19,21, 22, 23, 13, 12, 14, 27, 26, 25, 33, 32};
+const uint8_t outputPins[NUM_OUTPUTS] = {19 , 21, 22, 23, 13, 12, 14, 27, 26, 25, 33, 32};
 
-#define NUM_EVENT (NUM_INPUTS + NUM_INPUTS * NUM_TURNOUTS + 3619) 
+#define NUM_EVENT (NUM_INPUTS + NUM_INPUTS * NUM_TURNOUTS + 36) 
 
 
 // check the above is right:
