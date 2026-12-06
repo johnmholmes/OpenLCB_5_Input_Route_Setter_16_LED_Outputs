@@ -1,5 +1,7 @@
 # ESP32 Basic Series - Small Mimic Panel Node
 
+## Do not use version 4 of the ESP32 board manager it will cause the sketch to fail under Can Bus
+
 This **ESP32 node** is part of the Basic Series and is designed for small mimic panels in model railway layouts. It offers intuitive route control via buttons or network events, drives up to 8 turnouts with staggered timing, and provides 16 LED outputs for clear panel indications.
 
 ---
